@@ -1,0 +1,52 @@
+
+
+// Ecrire un algorithme qui demande à l'utilisateur de saisir deux nombres, puis affiche leur somme
+
+algorithme somme_entiers
+    variables : nombre1, nombre2, somme
+
+    début
+        ecrire "Entrez le premier nombre : "
+        lire nombre1
+        ecrire "Entrez le deuxième nombre : "
+        lire nombre2
+        somme <- nombre1 + nombre2
+        ecrire "La somme des nombres est : ", somme
+    fin
+
+//  Ecrire un algorithme qui demande à l'utilisateur de saisir un 
+//   nombre, puis affiche s'il est positif ou negatif
+algorithme positif_negatif
+    variables : nombre : entier
+
+    début
+        ecrire "Entrez un nombre : "
+        lire nombre
+        si nombre >= 0 alors
+            ecrire "Le nombre est positif"
+        sinon
+            ecrire "Le nombre est negatif"
+    fin
+
+
+// Afficher les nombres de 1 à 10 avec une boucle pour
+algorithme afficher_nombres
+    variable : i : entier
+
+    début
+        pour i de 1 à 10 faire
+            ecrire i
+        fin pour
+    fin
+
+// afficher les nombres de 1 à 10 avec une boucle tant que
+algorithme afficher_nombres
+    variable : i : entier
+
+    début
+        i <- 1
+        tant que i <= 10 faire
+            ecrire i
+            i <- i + 1
+        fin
+    fin
